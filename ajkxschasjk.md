@@ -1,1 +1,0 @@
-![](https://github.com/ziamajr/CS5590PythonLabAssignment/blob/master/inclass1/inclass1.1.py)
