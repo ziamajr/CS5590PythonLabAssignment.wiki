@@ -6,6 +6,9 @@
 print("This program will check if a string contains all letters of the alphabet")
 print("\n")
 
+![](uhgh)
+
+
 #Ask user to enter their string
 usr_str = (input("Please enter your string to be evaluated: "))
 
